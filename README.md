@@ -1,4 +1,4 @@
-# 3601_Assign2_Solution
+# Employee-Directory
 
 A study **Java/JSP** web application packaged as a **Maven WAR** (no framework). 
 Contains JSP views, servlets/controllers, and configuration (XML/JSON/props).
